@@ -59,9 +59,6 @@ public class AllinOne {
         default:
           System.out.println("Xin moi chon lai lua chon !");
       }
-    }
-    while (true);
+    } while (true);
   }
 }
-
-
