@@ -8,7 +8,6 @@ public class video93 {
     Runnable task = new Runnable() {
       @Override
       public void run() {
-
         OrderStatus myStatus = OrderStatus.CANCELLED;
 
         Order myOrder = new Order("BO11", myStatus);

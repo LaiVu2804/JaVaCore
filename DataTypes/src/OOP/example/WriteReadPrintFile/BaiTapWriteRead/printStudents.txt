@@ -1,0 +1,11 @@
+================ STUDENT REPORT ==============
+Name         Score   Pass/Fail
+--------------------------------------------------
+LaiHoangVu   10.0    PASS    
+TranDucVan   9.0     PASS    
+TranManhHung 8.0     PASS    
+NguyenHoaiNam 7.5     PASS    
+NguyenVietQuang 6.9     PASS    
+-----------------------------------
+Average score: 8.28
+================================================

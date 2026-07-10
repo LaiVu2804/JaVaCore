@@ -5,6 +5,7 @@ public class InventoryItem <T> {
 
   private T id;
   private String name;
+  private Double price;
 
   public InventoryItem(T id, String name) {
     this.id = id;

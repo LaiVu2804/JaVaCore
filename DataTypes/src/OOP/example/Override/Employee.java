@@ -39,4 +39,9 @@ public class Employee {
   public void setSalary(double salary) {
     this.salary = salary;
   }
+
+  public static void main(String[] args) {
+    Employee e = new Employee("Jim", 22, 30000);
+    System.out.println(e);
+  }
 }

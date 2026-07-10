@@ -4,12 +4,12 @@ public class Manager extends Person implements Trainable {
 
   private int teamSize;
 
-  public Manager(String name, int age, int teamSize) {
-    super(name, age);
-    this.teamSize = teamSize;
-  }
+    public Manager(String name, int age, int teamSize) {
+        super(name, age);
+        this.teamSize = teamSize;
+    }
 
-  public int getTeamSize() {
+    public int getTeamSize() {
     return teamSize;
   }
 

@@ -11,7 +11,5 @@ public class keThua {
     System.out.println();
     nvFullTime.ttNV();
     System.out.println("Luong nvPartTime: " + nvFullTime.tinhLuong());
-
-
   }
 }

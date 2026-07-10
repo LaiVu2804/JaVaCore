@@ -1,0 +1,5 @@
+LaiHoangVu,10
+TranDucVan,9
+TranManhHung,8
+NguyenHoaiNam,7.5
+NguyenVietQuang,6.9
